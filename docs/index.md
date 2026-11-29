@@ -1,5 +1,7 @@
 # Kiln
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 Kiln is a deterministic, positional, little-endian binary wire format for typed records and dense numeric tensor directories. It is implemented from scratch across 11 languages—Mojo (reference implementation in this repository), Go, Rust, Zig, C, C++, Python, Java, Swift, C#, and TypeScript—and golden-file tested against a single normative specification.
 
 ## Specification Summary
